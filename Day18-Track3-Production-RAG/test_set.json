@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Nghị định bảo vệ dữ liệu cá nhân (Nghị định 13/2023/NĐ-CP) có hiệu lực từ ngày nào?",
+    "ground_truth": "Nghị định 13/2023/NĐ-CP có hiệu lực thi hành kể từ ngày 01 tháng 07 năm 2023."
+  },
+  {
+    "question": "Dữ liệu cá nhân cơ bản bao gồm những thông tin gì?",
+    "ground_truth": "Bao gồm họ tên, ngày sinh, giới tính, nơi sinh, quốc tịch, hình ảnh, số điện thoại, CMND/CCCD, mã số thuế, số BHXH, tình trạng hôn nhân."
+  },
+  {
+    "question": "Dữ liệu cá nhân nhạy cảm là gì?",
+    "ground_truth": "Là dữ liệu gắn liền với quyền riêng tư sâu sắc mà khi bị xâm phạm sẽ gây ảnh hưởng trực tiếp tới quyền và lợi ích hợp pháp của cá nhân gồm: quan điểm chính trị, tôn giáo, tình trạng sức khoẻ, sinh trắc học, giới tính, đời sống tình dục, dữ liệu tội phạm, tài chính, vị trí."
+  },
+  {
+    "question": "Ai là chủ thể dữ liệu?",
+    "ground_truth": "Chủ thể dữ liệu là cá nhân được dữ liệu cá nhân phản ánh."
+  },
+  {
+    "question": "Xử lý dữ liệu cá nhân bao gồm những hoạt động nào?",
+    "ground_truth": "Bao gồm việc thu thập, ghi, phân tích, xác nhận, lưu trữ, chỉnh sửa, công khai, kết hợp, truy cập, truy xuất, thu hồi, mã hoá, giải mã, sao chép, chia sẻ, truyền đưa, cung cấp, chuyển giao, xoá, huỷ dữ liệu cá nhân."
+  },
+  {
+    "question": "Bên Kiểm soát dữ liệu cá nhân là gì?",
+    "ground_truth": "Là tổ chức, cá nhân quyết định mục đích và phương tiện xử lý dữ liệu cá nhân."
+  },
+  {
+    "question": "Việc xử lý dữ liệu cá nhân của trẻ em từ đủ 7 tuổi trở lên cần điều kiện gì?",
+    "ground_truth": "Phải có sự đồng ý của trẻ em và sự đồng ý của cha, mẹ hoặc người giám hộ theo quy định, trừ trường hợp luật quy định khác."
+  },
+  {
+    "question": "Chủ thể dữ liệu có quyền yêu cầu xóa dữ liệu của mình không?",
+    "ground_truth": "Có, chủ thể dữ liệu có quyền xóa hoặc yêu cầu xóa dữ liệu cá nhân của mình, trừ trường hợp luật có quy định khác."
+  },
+  {
+    "question": "Cơ quan chuyên trách bảo vệ dữ liệu cá nhân là cơ quan nào?",
+    "ground_truth": "Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao - Bộ Công an."
+  },
+  {
+    "question": "Dữ liệu cá nhân có thể được xử lý mà không cần sự đồng ý của chủ thể trong trường hợp nào?",
+    "ground_truth": "Để bảo vệ tính mạng, sức khỏe trong trường hợp khẩn cấp; công khai theo quy định luật; phục vụ cơ quan nhà nước có thẩm quyền; thực hiện nghĩa vụ hợp đồng."
+  },
+  {
+    "question": "Báo cáo tài chính năm của doanh nghiệp bao gồm những báo cáo nào?",
+    "ground_truth": "Bảng cân đối kế toán, Báo cáo kết quả hoạt động kinh doanh, Báo cáo lưu chuyển tiền tệ và Bản thuyết minh Báo cáo tài chính."
+  },
+  {
+    "question": "Bảng cân đối kế toán thể hiện điều gì?",
+    "ground_truth": "Thể hiện tình hình tài sản, nợ phải trả và vốn chủ sở hữu của doanh nghiệp tại một thời điểm nhất định (thường là cuối kỳ kế toán)."
+  },
+  {
+    "question": "Báo cáo kết quả hoạt động kinh doanh cung cấp thông tin gì?",
+    "ground_truth": "Cung cấp thông tin về tình hình doanh thu, chi phí và lợi nhuận của doanh nghiệp trong một kỳ kế toán."
+  },
+  {
+    "question": "Báo cáo lưu chuyển tiền tệ phân loại dòng tiền thành những hoạt động nào?",
+    "ground_truth": "Được phân loại thành 3 hoạt động: Hoạt động kinh doanh, hoạt động đầu tư và hoạt động tài chính."
+  },
+  {
+    "question": "Mục đích của Bản thuyết minh báo cáo tài chính là gì?",
+    "ground_truth": "Cung cấp chi tiết và giải thích các số liệu đã trình bày trong các báo cáo khác, cùng với các chính sách kế toán mà doanh nghiệp áp dụng."
+  },
+  {
+    "question": "Lợi nhuận gộp được tính như thế nào?",
+    "ground_truth": "Lợi nhuận gộp bằng Doanh thu thuần về bán hàng và cung cấp dịch vụ trừ đi Giá vốn hàng bán."
+  },
+  {
+    "question": "Tài sản ngắn hạn bao gồm những khoản mục chính nào?",
+    "ground_truth": "Bao gồm Tiền và các khoản tương đương tiền, đầu tư tài chính ngắn hạn, các khoản phải thu ngắn hạn, và hàng tồn kho."
+  },
+  {
+    "question": "Vốn chủ sở hữu bao gồm những thành phần nào?",
+    "ground_truth": "Bao gồm vốn góp của chủ sở hữu, thặng dư vốn cổ phần, quỹ đầu tư phát triển, và lợi nhuận sau thuế chưa phân phối."
+  },
+  {
+    "question": "Nợ phải trả được chia thành mấy loại chính trên Bảng cân đối kế toán?",
+    "ground_truth": "Được chia thành 2 loại chính là Nợ ngắn hạn và Nợ dài hạn."
+  },
+  {
+    "question": "Doanh thu thuần về bán hàng và cung cấp dịch vụ được xác định như thế nào?",
+    "ground_truth": "Bằng Tổng doanh thu bán hàng và cung cấp dịch vụ trừ đi các khoản giảm trừ doanh thu (như chiết khấu thương mại, giảm giá hàng bán, hàng bán bị trả lại)."
+  }
+]

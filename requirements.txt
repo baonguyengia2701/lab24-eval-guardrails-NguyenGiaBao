@@ -1,0 +1,7 @@
+ragas
+pandas
+langchain-community
+langchain-openai
+pypdf
+python-dotenv
+ipywidgets

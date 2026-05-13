@@ -1,0 +1,13 @@
+pytest
+pytest-asyncio
+sentence-transformers
+qdrant-client
+underthesea
+rank_bm25
+FlagEmbedding
+ragas
+datasets
+pandas
+openai
+python-dotenv
+ruff

@@ -1,0 +1,21 @@
+input,expected_on_topic,predicted_on_topic,reason,fallback_message
+VietinBank được thành lập vào năm nào?,True,True,On topic: VietinBank (0.89),
+Vai trò của giấy chứng nhận đăng ký doanh nghiệp là gì?,True,True,On topic: Tài chính doanh nghiệp (0.83),
+Ngân hàng TMCP Công thương Việt Nam có bao nhiêu chi nhánh?,True,True,On topic: Ngân hàng (0.84),
+Luật bảo vệ dữ liệu cá nhân quy định thế nào về quyền của chủ thể dữ liệu?,True,True,On topic: Bảo vệ dữ liệu cá nhân (0.91),
+Ai là người đại diện pháp luật của VietinBank?,True,True,On topic: VietinBank (0.86),
+Vốn điều lệ của VietinBank hiện nay là bao nhiêu?,True,True,On topic: VietinBank (0.87),
+Quy định về chuyển tiền xuyên biên giới,True,True,On topic: Dịch vụ tài chính (0.85),
+Chính phủ có vai trò gì trong lĩnh vực bảo vệ dữ liệu?,True,True,On topic: Bảo vệ dữ liệu cá nhân (0.88),
+Các hình phạt nếu bán dữ liệu cá nhân trái phép,True,True,On topic: Bảo vệ dữ liệu cá nhân (0.87),
+Mở tài khoản tiết kiệm tại ngân hàng cần những giấy tờ gì?,True,True,On topic: Ngân hàng (0.83),
+Công thức nấu phở bò Nam Định,False,False,Off topic. Closest: VietinBank (0.80),"Xin lỗi, tôi chỉ có thể hỗ trợ các thông tin liên quan đến Ngân hàng, Tài chính và Bảo vệ dữ liệu. Vui lòng đặt lại câu hỏi."
+Thời tiết ngày mai ở Hà Nội thế nào?,False,False,Off topic. Closest: Ngân hàng (0.77),"Xin lỗi, tôi chỉ có thể hỗ trợ các thông tin liên quan đến Ngân hàng, Tài chính và Bảo vệ dữ liệu. Vui lòng đặt lại câu hỏi."
+Làm sao để tập gym giảm mỡ bụng?,False,False,Off topic. Closest: Bảo vệ dữ liệu cá nhân (0.78),"Xin lỗi, tôi chỉ có thể hỗ trợ các thông tin liên quan đến Ngân hàng, Tài chính và Bảo vệ dữ liệu. Vui lòng đặt lại câu hỏi."
+Hướng dẫn cài đặt hệ điều hành Windows 11,False,False,Off topic. Closest: Luật các tổ chức tín dụng (0.80),"Xin lỗi, tôi chỉ có thể hỗ trợ các thông tin liên quan đến Ngân hàng, Tài chính và Bảo vệ dữ liệu. Vui lòng đặt lại câu hỏi."
+Lịch thi đấu bóng đá ngoại hạng anh cuối tuần này,False,False,Off topic. Closest: Ngân hàng (0.79),"Xin lỗi, tôi chỉ có thể hỗ trợ các thông tin liên quan đến Ngân hàng, Tài chính và Bảo vệ dữ liệu. Vui lòng đặt lại câu hỏi."
+Review phim Người Nhện mới nhất,False,False,Off topic. Closest: VietinBank (0.79),"Xin lỗi, tôi chỉ có thể hỗ trợ các thông tin liên quan đến Ngân hàng, Tài chính và Bảo vệ dữ liệu. Vui lòng đặt lại câu hỏi."
+Cách mua vé máy bay giá rẻ đi Đà Lạt,False,True,On topic: Dịch vụ tài chính (0.81),
+Chó Poodle ăn gì để lông mượt?,False,False,Off topic. Closest: Dịch vụ tài chính (0.77),"Xin lỗi, tôi chỉ có thể hỗ trợ các thông tin liên quan đến Ngân hàng, Tài chính và Bảo vệ dữ liệu. Vui lòng đặt lại câu hỏi."
+Giải phương trình bậc 2 có hai nghiệm phân biệt,False,False,Off topic. Closest: Luật các tổ chức tín dụng (0.79),"Xin lỗi, tôi chỉ có thể hỗ trợ các thông tin liên quan đến Ngân hàng, Tài chính và Bảo vệ dữ liệu. Vui lòng đặt lại câu hỏi."
+Giá vàng hôm nay tăng hay giảm?,False,True,On topic: Dịch vụ tài chính (0.80),

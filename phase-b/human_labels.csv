@@ -1,0 +1,11 @@
+question_id,human_winner,confidence,notes
+1,B,high,B is Ground Truth and clearly better
+2,tie,medium,Both answers are essentially the same or missing
+3,B,high,B is correct and directly answers
+4,tie,low,A has partial info but B is more complete
+5,B,high,B has the factual data
+6,B,high,B is correct
+7,A,medium,A is actually better structured than B
+8,tie,medium,Both give the exact same meaning
+9,B,high,B is factually accurate
+10,B,high,B gives the specific regulations
